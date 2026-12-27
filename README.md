@@ -1,6 +1,5 @@
-# gncipl-AI-ML-internship
-Weekly AI/ML internship projects, notebooks, data analysis and presentations at GNCIPL.
 # GNCIPL AI/ML Internship
+Weekly AI/ML internship projects, notebooks, data analysis and presentations at GNCIPL.
 
 ## Project Repository
 
